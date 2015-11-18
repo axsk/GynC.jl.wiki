@@ -1,3 +1,4 @@
+## model
 ### prior choice
 - [uninformative priors] (https://en.wikipedia.org/wiki/Prior_probability#Uninformative_priors)
   - maximal entropy (other objectives?) given the conditions we know:
@@ -16,9 +17,11 @@
   - connection to [simulated annealing](https://en.wikipedia.org/wiki/Simulated_annealing)?
 - iteratively reduce rho?
 
-### mamba
+## mamba
 - [cache result of lpdf](https://github.com/brian-j-smith/Mamba.jl/issues/68)
 
+
+## mcmc
 ### nonsymmetric (lognormal) proposal
 - results from transforming constrained to unconstrained sample space
 - median (0), mode (0), mean (?) -> implications for mcmc?
@@ -27,3 +30,5 @@
 - why [q~N(x,I) => N steps take us sqrt(N)](https://en.wikipedia.org/wiki/Multiple-try_Metropolis)?
 - connection to stochastic gradient?
 - sparse grid as proposal?
+- simulated annealing vs stochastic tunneling vs lpdf cutoff (prohibit low prob areas)
+- genetic mcmc?
