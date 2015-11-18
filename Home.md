@@ -12,6 +12,7 @@
 
 ### effect of rho on exploration/exploitation
 - larger rho leads to higher gradients far away from peaks
+  - => high acceptance rate
   - connection to [simulated annealing](https://en.wikipedia.org/wiki/Simulated_annealing)?
 - iteratively reduce rho?
 
@@ -19,4 +20,8 @@
 - [cache result of lpdf](https://github.com/brian-j-smith/Mamba.jl/issues/68)
 
 ### nonsymmetric (lognormal) proposal
+- results from transforming constrained to unconstrained sample space
 - median (0), mode (0), mean (?) -> implications for mcmc?
+
+### mcmc
+- why [q~N(x,I) => N steps take us sqrt(N)](https://en.wikipedia.org/wiki/Multiple-try_Metropolis)?
