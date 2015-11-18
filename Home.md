@@ -25,3 +25,4 @@
 
 ### mcmc
 - why [q~N(x,I) => N steps take us sqrt(N)](https://en.wikipedia.org/wiki/Multiple-try_Metropolis)?
+- connection to stochastic gradient?
